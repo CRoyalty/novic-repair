@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Novice Repair — Python debugging with context</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="page-width header-inner">
+        <div>
+          <p class="eyebrow">Lakehead University · COMP 5112 student prototype</p>
+          <a class="brand" href="/">Novice Repair<span>Python debugging with context</span></a>
+        </div>
+        <nav aria-label="Main navigation">
+          <button class="nav-button active" data-view="learner" aria-pressed="true">Fix my code</button>
+          <button class="nav-button" data-view="research" aria-pressed="false">Research comparison</button>
+          <button class="nav-button" data-view="connection" aria-pressed="false">Connect a model</button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-width">
+      <div id="startup-error" class="message error" role="alert" hidden></div>
+      <p id="connection-status" class="connection-status" aria-live="polite">Loading the local app…</p>
+
+      <!-- The learner screen: code, intended behavior, then a repair. -->
+      <section id="view-learner" class="view">
+        <div class="intro">
+          <p class="eyebrow">Small changes. Clear explanations.</p>
+          <h1>Fix your Python.<br>Keep your approach.</h1>
+          <p>Paste a short program that gives the wrong answer. Tell us what it should do, and get a focused repair with an explanation.</p>
+        </div>
+
+        <details class="sample-picker">
+          <summary>New here? Try a sample first</summary>
+          <p>These are synthetic examples written for the project, not student submissions.</p>
+          <div class="inline-fields">
+            <label for="sample">Choose a sample</label>
+            <select id="sample" aria-label="Synthetic sample"></select>
+            <button id="load-sample" class="button secondary">Load sample</button>
+          </div>
+        </details>
+
+        <div class="workspace">
+          <section class="editor-section" aria-labelledby="input-heading">
+            <h2 id="input-heading">1. Your Python code</h2>
+            <label for="code">Paste or write up to 100 lines</label>
+            <textarea id="code" class="code-editor" spellcheck="false" autocapitalize="off" autocomplete="off" placeholder="Paste your Python code here. You can keep your own function and variable names."></textarea>
+            <p class="hint">Focus: code that runs but produces the wrong result. Keep private information and API keys out of your code.</p>
+
+            <h2>2. What should it do?</h2>
+            <label for="context">Describe the task and the wrong result you noticed</label>
+            <textarea id="context" class="context-editor" placeholder="For example: Count the even numbers in a list. For [2, 4, 5], I expect 2, but my program returns 1."></textarea>
+
+            <details class="examples-details">
+              <summary>Add an input and expected answer (optional)</summary>
+              <p class="hint">Automatic checks currently support one simple function. For a list argument, enter <code>[[2, 4, 5]]</code>. Its expected answer might be <code>2</code>. Scripts can still be sent to an LLM, but are not executed here.</p>
+              <div id="examples"></div>
+              <button id="add-example" class="text-button">+ Add an example</button>
+            </details>
+
+            <div class="actions">
+              <button id="repair" class="button primary">Get a small repair</button>
+              <button id="copy-prompt" class="button secondary">Copy prompt</button>
+            </div>
+            <button id="demo" class="text-button" hidden>Show this sample’s repair without an API key</button>
+            <p class="hint">Copy prompt lets you use ChatGPT, Claude, or Gemini manually. API use sends your code to the selected provider and may incur a charge.</p>
+            <p id="input-message" class="message" role="status" hidden></p>
+
+            <details id="manual-panel">
+              <summary>Bring back an answer from an LLM</summary>
+              <p>After using Copy prompt, paste the model’s JSON answer below. Or paste its code and explanation separately.</p>
+              <label for="response-json">JSON answer (if supplied)</label>
+              <textarea id="response-json" class="small-code" spellcheck="false"></textarea>
+              <label for="manual-code">Otherwise, paste the repaired Python code</label>
+              <textarea id="manual-code" class="small-code" spellcheck="false"></textarea>
+              <label for="manual-explanation">Paste its explanation</label>
+              <textarea id="manual-explanation"></textarea>
+              <button id="check-manual" class="button secondary">Show and check this answer</button>
+            </details>
+          </section>
+
+          <section id="result" class="result-section" aria-labelledby="result-heading">
+            <div id="empty-result" class="empty-result">
+              <div class="empty-symbol" aria-hidden="true">{ }</div>
+              <h2>Your repair will appear here</h2>
+              <p>We’ll show the mistake, the suggested code, and why the small change helps.</p>
+              <p class="hint">Try a sample to see the complete walkthrough without connecting a model.</p>
+            </div>
+            <div id="result-content" hidden>
+              <p id="result-source" class="source-label"></p>
+              <h2 id="result-heading">Your repair</h2>
+              <h3>What went wrong</h3>
+              <p id="diagnosis"></p>
+              <div class="code-heading">
+                <h3>Suggested repaired code</h3>
+                <button id="copy-code" class="text-button">Copy code</button>
+              </div>
+              <pre id="repaired-code" tabindex="0"></pre>
+              <h3>Why this change works</h3>
+              <p id="explanation" class="explanation"></p>
+              <p id="assumptions" class="hint" hidden></p>
+              <div id="verification" class="verification"></div>
+              <details>
+                <summary>See exactly what changed</summary>
+                <pre id="diff" class="diff" tabindex="0"></pre>
+                <p class="hint">One replaced line counts as one deletion and one insertion. Fewer edits alone do not prove correctness.</p>
+              </details>
+              <button id="export" class="button secondary">Save this repair</button>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <!-- Research controls are separate from the beginner's workflow. -->
+      <section id="view-research" class="view" hidden>
+        <div class="intro compact">
+          <p class="eyebrow">Researcher view</p>
+          <h1>Compare one change at a time.</h1>
+          <p>Use the code and task entered in Fix my code. “A/B” simply means two comparison conditions; we use their full names here.</p>
+        </div>
+        <section class="panel">
+          <label for="comparison">What do you want to compare?</label>
+          <select id="comparison">
+            <option value="context">Code only versus code with task context</option>
+            <option value="preservation">Ordinary versus intent-preserving instructions</option>
+          </select>
+          <p id="comparison-description">Both prompts ask for minimal repairs. Only the task description and visible examples change.</p>
+          <p class="hint">Same original program, same exact model, same output format, same evaluator tests. The reference repair and hidden tests stay outside both prompts.</p>
+          <div class="actions">
+            <button id="build-comparison" class="button secondary">Create comparison prompts</button>
+            <button id="run-comparison" class="button primary">Run both with the connected model</button>
+          </div>
+          <p class="hint">A live comparison sends two API requests. No automatic fallback or silent retries.</p>
+          <p id="research-message" class="message" role="status" hidden></p>
+        </section>
+        <div id="comparison-results" class="comparison-results"></div>
+        <button id="export-comparison" class="button secondary" hidden>Save comparison record</button>
+      </section>
+
+      <!-- Credentials stay in the local Python server's memory, not browser storage. -->
+      <section id="view-connection" class="view" hidden>
+        <div class="intro compact">
+          <p class="eyebrow">Model connection</p>
+          <h1>Use an existing LLM.</h1>
+          <p>This project adds context, repair instructions, and evaluation around a pretrained model. It does not train a new LLM.</p>
+        </div>
+        <section class="panel connection-panel">
+          <label for="provider">Provider</label>
+          <select id="provider">
+            <option value="openai">OpenAI — GPT models</option>
+            <option value="anthropic">Anthropic — Claude models</option>
+            <option value="gemini">Google — Gemini models</option>
+          </select>
+          <label for="model">Exact model ID from your provider account</label>
+          <input id="model" placeholder="Enter the exact model ID you will use">
+          <p class="hint">Keep that ID fixed during a comparison. Record each provider/model separately.</p>
+          <label for="api-key">API key</label>
+          <input id="api-key" type="password" autocomplete="off" placeholder="Paste your key here, not into chat or code">
+          <p class="hint">The key stays in this local server session only. It is cleared when you stop the app. It is not included in exported results.</p>
+          <button id="save-connection" class="button primary">Save connection settings</button>
+          <p id="connection-message" class="message" role="status" hidden></p>
+          <details>
+            <summary>Where do the key and model ID come from?</summary>
+            <p>Use the API/developer console for the provider you choose. Check its current model access and usage terms. A chat application and an API connection are separate interfaces.</p>
+            <ul>
+              <li><a href="https://platform.openai.com/api-keys" target="_blank" rel="noreferrer">OpenAI developer console</a></li>
+              <li><a href="https://platform.claude.com/settings/keys" target="_blank" rel="noreferrer">Claude developer console</a></li>
+              <li><a href="https://aistudio.google.com/apikey" target="_blank" rel="noreferrer">Google AI Studio</a></li>
+            </ul>
+            <p>No API key? Load a sample, or use Copy prompt and Bring back an answer.</p>
+          </details>
+        </section>
+      </section>
+    </main>
+
+    <footer class="page-width site-footer">
+      <p>Research prototype · Suggestions need checking · Synthetic samples are labelled · No student survey data has been collected</p>
+    </footer>
+  </body>
+</html>

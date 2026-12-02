@@ -1,0 +1,20 @@
+{
+  "timestamp_utc": "2026-10-28T20:52:15.947080+00:00",
+  "tasks": 25,
+  "evaluation_tasks": 20,
+  "development_tasks": 5,
+  "case_specifications": 125,
+  "reference_tasks_all_pass": 25,
+  "faulty_tasks_detected": 25,
+  "baseline_tasks_all_heldout_pass": 13,
+  "task_families": {
+    "accumulator": 5,
+    "condition": 5,
+    "boundary": 5,
+    "return": 5,
+    "variable": 5
+  },
+  "live_llm_results": 0,
+  "survey_responses": 0,
+  "evidence_boundary": "Executed offline validation and mutation baseline; not LLM context-comparison evidence."
+}

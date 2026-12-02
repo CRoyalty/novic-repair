@@ -1,0 +1,1462 @@
+[
+  {
+    "id": "acc_01",
+    "category": "accumulator",
+    "title": "Count multiples of 2",
+    "specification": "Return the number of integers divisible by 2. Empty lists return 0.",
+    "function": "solve",
+    "buggy_code": "def solve(numbers):\n    count = 0\n    for n in numbers:\n        if n % 2 == 0:\n            count = 1\n    return count\n",
+    "reference_code": "def solve(numbers):\n    count = 0\n    for n in numbers:\n        if n % 2 == 0:\n            count += 1\n    return count\n",
+    "fault_line": 5,
+    "visible_tests": [
+      {
+        "args": [
+          [
+            2,
+            4,
+            5
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            1,
+            3,
+            7
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "heldout_tests": [
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0,
+            -2,
+            5,
+            6
+          ]
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          [
+            8,
+            8,
+            8
+          ]
+        ],
+        "expected": 3
+      }
+    ],
+    "explanation": "Assignment resets the count. Increment the accumulator for each qualifying value.",
+    "split": "evaluation",
+    "provenance": "AI-assisted authored synthetic novice-style task; not a student submission"
+  },
+  {
+    "id": "acc_02",
+    "category": "accumulator",
+    "title": "Count multiples of 3",
+    "specification": "Return the number of integers divisible by 3. Empty lists return 0.",
+    "function": "solve",
+    "buggy_code": "def solve(numbers):\n    count = 0\n    for n in numbers:\n        if n % 3 == 0:\n            count = 1\n    return count\n",
+    "reference_code": "def solve(numbers):\n    count = 0\n    for n in numbers:\n        if n % 3 == 0:\n            count += 1\n    return count\n",
+    "fault_line": 5,
+    "visible_tests": [
+      {
+        "args": [
+          [
+            2,
+            4,
+            5
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            1,
+            3,
+            7
+          ]
+        ],
+        "expected": 1
+      }
+    ],
+    "heldout_tests": [
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0,
+            -2,
+            5,
+            6
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            8,
+            8,
+            8
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "explanation": "Assignment resets the count. Increment the accumulator for each qualifying value.",
+    "split": "evaluation",
+    "provenance": "AI-assisted authored synthetic novice-style task; not a student submission"
+  },
+  {
+    "id": "acc_03",
+    "category": "accumulator",
+    "title": "Count multiples of 4",
+    "specification": "Return the number of integers divisible by 4. Empty lists return 0.",
+    "function": "solve",
+    "buggy_code": "def solve(numbers):\n    count = 0\n    for n in numbers:\n        if n % 4 == 0:\n            count = 1\n    return count\n",
+    "reference_code": "def solve(numbers):\n    count = 0\n    for n in numbers:\n        if n % 4 == 0:\n            count += 1\n    return count\n",
+    "fault_line": 5,
+    "visible_tests": [
+      {
+        "args": [
+          [
+            2,
+            4,
+            5
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            1,
+            3,
+            7
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "heldout_tests": [
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0,
+            -2,
+            5,
+            6
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            8,
+            8,
+            8
+          ]
+        ],
+        "expected": 3
+      }
+    ],
+    "explanation": "Assignment resets the count. Increment the accumulator for each qualifying value.",
+    "split": "evaluation",
+    "provenance": "AI-assisted authored synthetic novice-style task; not a student submission"
+  },
+  {
+    "id": "acc_04",
+    "category": "accumulator",
+    "title": "Count multiples of 5",
+    "specification": "Return the number of integers divisible by 5. Empty lists return 0.",
+    "function": "solve",
+    "buggy_code": "def solve(numbers):\n    count = 0\n    for n in numbers:\n        if n % 5 == 0:\n            count = 1\n    return count\n",
+    "reference_code": "def solve(numbers):\n    count = 0\n    for n in numbers:\n        if n % 5 == 0:\n            count += 1\n    return count\n",
+    "fault_line": 5,
+    "visible_tests": [
+      {
+        "args": [
+          [
+            2,
+            4,
+            5
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            1,
+            3,
+            7
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "heldout_tests": [
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0,
+            -2,
+            5,
+            6
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            8,
+            8,
+            8
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "explanation": "Assignment resets the count. Increment the accumulator for each qualifying value.",
+    "split": "evaluation",
+    "provenance": "AI-assisted authored synthetic novice-style task; not a student submission"
+  },
+  {
+    "id": "acc_05",
+    "category": "accumulator",
+    "title": "Count multiples of 6",
+    "specification": "Return the number of integers divisible by 6. Empty lists return 0.",
+    "function": "solve",
+    "buggy_code": "def solve(numbers):\n    count = 0\n    for n in numbers:\n        if n % 6 == 0:\n            count = 1\n    return count\n",
+    "reference_code": "def solve(numbers):\n    count = 0\n    for n in numbers:\n        if n % 6 == 0:\n            count += 1\n    return count\n",
+    "fault_line": 5,
+    "visible_tests": [
+      {
+        "args": [
+          [
+            2,
+            4,
+            5
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            1,
+            3,
+            7
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "heldout_tests": [
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0,
+            -2,
+            5,
+            6
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            8,
+            8,
+            8
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "explanation": "Assignment resets the count. Increment the accumulator for each qualifying value.",
+    "split": "development",
+    "provenance": "AI-assisted authored synthetic novice-style task; not a student submission"
+  },
+  {
+    "id": "con_06",
+    "category": "condition",
+    "title": "Count values at least 0",
+    "specification": "Count values greater than or equal to 0, including the boundary.",
+    "function": "solve",
+    "buggy_code": "def solve(numbers):\n    count = 0\n    for n in numbers:\n        if n > 0:\n            count += 1\n    return count\n",
+    "reference_code": "def solve(numbers):\n    count = 0\n    for n in numbers:\n        if n >= 0:\n            count += 1\n    return count\n",
+    "fault_line": 4,
+    "visible_tests": [
+      {
+        "args": [
+          [
+            -1,
+            0,
+            1
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            4
+          ]
+        ],
+        "expected": 1
+      }
+    ],
+    "heldout_tests": [
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0,
+            0
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            -2,
+            -1
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "explanation": "The strict comparison excludes values equal to the boundary. Include equality.",
+    "split": "evaluation",
+    "provenance": "AI-assisted authored synthetic novice-style task; not a student submission"
+  },
+  {
+    "id": "con_07",
+    "category": "condition",
+    "title": "Count values at least 5",
+    "specification": "Count values greater than or equal to 5, including the boundary.",
+    "function": "solve",
+    "buggy_code": "def solve(numbers):\n    count = 0\n    for n in numbers:\n        if n > 5:\n            count += 1\n    return count\n",
+    "reference_code": "def solve(numbers):\n    count = 0\n    for n in numbers:\n        if n >= 5:\n            count += 1\n    return count\n",
+    "fault_line": 4,
+    "visible_tests": [
+      {
+        "args": [
+          [
+            4,
+            5,
+            6
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            9
+          ]
+        ],
+        "expected": 1
+      }
+    ],
+    "heldout_tests": [
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            5,
+            5
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            3,
+            4
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "explanation": "The strict comparison excludes values equal to the boundary. Include equality.",
+    "split": "evaluation",
+    "provenance": "AI-assisted authored synthetic novice-style task; not a student submission"
+  },
+  {
+    "id": "con_08",
+    "category": "condition",
+    "title": "Count values at least 10",
+    "specification": "Count values greater than or equal to 10, including the boundary.",
+    "function": "solve",
+    "buggy_code": "def solve(numbers):\n    count = 0\n    for n in numbers:\n        if n > 10:\n            count += 1\n    return count\n",
+    "reference_code": "def solve(numbers):\n    count = 0\n    for n in numbers:\n        if n >= 10:\n            count += 1\n    return count\n",
+    "fault_line": 4,
+    "visible_tests": [
+      {
+        "args": [
+          [
+            9,
+            10,
+            11
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            14
+          ]
+        ],
+        "expected": 1
+      }
+    ],
+    "heldout_tests": [
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            10,
+            10
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            8,
+            9
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "explanation": "The strict comparison excludes values equal to the boundary. Include equality.",
+    "split": "evaluation",
+    "provenance": "AI-assisted authored synthetic novice-style task; not a student submission"
+  },
+  {
+    "id": "con_09",
+    "category": "condition",
+    "title": "Count values at least 15",
+    "specification": "Count values greater than or equal to 15, including the boundary.",
+    "function": "solve",
+    "buggy_code": "def solve(numbers):\n    count = 0\n    for n in numbers:\n        if n > 15:\n            count += 1\n    return count\n",
+    "reference_code": "def solve(numbers):\n    count = 0\n    for n in numbers:\n        if n >= 15:\n            count += 1\n    return count\n",
+    "fault_line": 4,
+    "visible_tests": [
+      {
+        "args": [
+          [
+            14,
+            15,
+            16
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            19
+          ]
+        ],
+        "expected": 1
+      }
+    ],
+    "heldout_tests": [
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            15,
+            15
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            13,
+            14
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "explanation": "The strict comparison excludes values equal to the boundary. Include equality.",
+    "split": "evaluation",
+    "provenance": "AI-assisted authored synthetic novice-style task; not a student submission"
+  },
+  {
+    "id": "con_10",
+    "category": "condition",
+    "title": "Count values at least 20",
+    "specification": "Count values greater than or equal to 20, including the boundary.",
+    "function": "solve",
+    "buggy_code": "def solve(numbers):\n    count = 0\n    for n in numbers:\n        if n > 20:\n            count += 1\n    return count\n",
+    "reference_code": "def solve(numbers):\n    count = 0\n    for n in numbers:\n        if n >= 20:\n            count += 1\n    return count\n",
+    "fault_line": 4,
+    "visible_tests": [
+      {
+        "args": [
+          [
+            19,
+            20,
+            21
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            24
+          ]
+        ],
+        "expected": 1
+      }
+    ],
+    "heldout_tests": [
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            20,
+            20
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            18,
+            19
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "explanation": "The strict comparison excludes values equal to the boundary. Include equality.",
+    "split": "development",
+    "provenance": "AI-assisted authored synthetic novice-style task; not a student submission"
+  },
+  {
+    "id": "bou_11",
+    "category": "boundary",
+    "title": "Sum powers of integers (1)",
+    "specification": "Return the sum of i to power 1 for integers 1 through n inclusive. n is between 0 and 10.",
+    "function": "solve",
+    "buggy_code": "def solve(n):\n    total = 0\n    for i in range(1, n):\n        total += i\n    return total\n",
+    "reference_code": "def solve(n):\n    total = 0\n    for i in range(1, n + 1):\n        total += i\n    return total\n",
+    "fault_line": 3,
+    "visible_tests": [
+      {
+        "args": [
+          3
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          5
+        ],
+        "expected": 15
+      }
+    ],
+    "heldout_tests": [
+      {
+        "args": [
+          0
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          1
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          7
+        ],
+        "expected": 28
+      }
+    ],
+    "explanation": "range excludes its stop value. Use n + 1 to include n.",
+    "split": "evaluation",
+    "provenance": "AI-assisted authored synthetic novice-style task; not a student submission"
+  },
+  {
+    "id": "bou_12",
+    "category": "boundary",
+    "title": "Sum powers of integers (2)",
+    "specification": "Return the sum of i to power 2 for integers 1 through n inclusive. n is between 0 and 10.",
+    "function": "solve",
+    "buggy_code": "def solve(n):\n    total = 0\n    for i in range(1, n):\n        total += i * i\n    return total\n",
+    "reference_code": "def solve(n):\n    total = 0\n    for i in range(1, n + 1):\n        total += i * i\n    return total\n",
+    "fault_line": 3,
+    "visible_tests": [
+      {
+        "args": [
+          3
+        ],
+        "expected": 14
+      },
+      {
+        "args": [
+          5
+        ],
+        "expected": 55
+      }
+    ],
+    "heldout_tests": [
+      {
+        "args": [
+          0
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          1
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          7
+        ],
+        "expected": 140
+      }
+    ],
+    "explanation": "range excludes its stop value. Use n + 1 to include n.",
+    "split": "evaluation",
+    "provenance": "AI-assisted authored synthetic novice-style task; not a student submission"
+  },
+  {
+    "id": "bou_13",
+    "category": "boundary",
+    "title": "Sum powers of integers (3)",
+    "specification": "Return the sum of i to power 3 for integers 1 through n inclusive. n is between 0 and 10.",
+    "function": "solve",
+    "buggy_code": "def solve(n):\n    total = 0\n    for i in range(1, n):\n        total += i * i * i\n    return total\n",
+    "reference_code": "def solve(n):\n    total = 0\n    for i in range(1, n + 1):\n        total += i * i * i\n    return total\n",
+    "fault_line": 3,
+    "visible_tests": [
+      {
+        "args": [
+          3
+        ],
+        "expected": 36
+      },
+      {
+        "args": [
+          5
+        ],
+        "expected": 225
+      }
+    ],
+    "heldout_tests": [
+      {
+        "args": [
+          0
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          1
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          7
+        ],
+        "expected": 784
+      }
+    ],
+    "explanation": "range excludes its stop value. Use n + 1 to include n.",
+    "split": "evaluation",
+    "provenance": "AI-assisted authored synthetic novice-style task; not a student submission"
+  },
+  {
+    "id": "bou_14",
+    "category": "boundary",
+    "title": "Sum powers of integers (4)",
+    "specification": "Return the sum of i to power 4 for integers 1 through n inclusive. n is between 0 and 10.",
+    "function": "solve",
+    "buggy_code": "def solve(n):\n    total = 0\n    for i in range(1, n):\n        total += i * i * i * i\n    return total\n",
+    "reference_code": "def solve(n):\n    total = 0\n    for i in range(1, n + 1):\n        total += i * i * i * i\n    return total\n",
+    "fault_line": 3,
+    "visible_tests": [
+      {
+        "args": [
+          3
+        ],
+        "expected": 98
+      },
+      {
+        "args": [
+          5
+        ],
+        "expected": 979
+      }
+    ],
+    "heldout_tests": [
+      {
+        "args": [
+          0
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          1
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          7
+        ],
+        "expected": 4676
+      }
+    ],
+    "explanation": "range excludes its stop value. Use n + 1 to include n.",
+    "split": "evaluation",
+    "provenance": "AI-assisted authored synthetic novice-style task; not a student submission"
+  },
+  {
+    "id": "bou_15",
+    "category": "boundary",
+    "title": "Sum powers of integers (5)",
+    "specification": "Return the sum of i to power 5 for integers 1 through n inclusive. n is between 0 and 10.",
+    "function": "solve",
+    "buggy_code": "def solve(n):\n    total = 0\n    for i in range(1, n):\n        total += i * i * i * i * i\n    return total\n",
+    "reference_code": "def solve(n):\n    total = 0\n    for i in range(1, n + 1):\n        total += i * i * i * i * i\n    return total\n",
+    "fault_line": 3,
+    "visible_tests": [
+      {
+        "args": [
+          3
+        ],
+        "expected": 276
+      },
+      {
+        "args": [
+          5
+        ],
+        "expected": 4425
+      }
+    ],
+    "heldout_tests": [
+      {
+        "args": [
+          0
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          1
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          7
+        ],
+        "expected": 29008
+      }
+    ],
+    "explanation": "range excludes its stop value. Use n + 1 to include n.",
+    "split": "development",
+    "provenance": "AI-assisted authored synthetic novice-style task; not a student submission"
+  },
+  {
+    "id": "ret_16",
+    "category": "return",
+    "title": "Scaled list sum (1)",
+    "specification": "Return 1 times the sum of all list values. Empty lists return 0.",
+    "function": "solve",
+    "buggy_code": "def solve(numbers):\n    total = 0\n    for n in numbers:\n        total += n * 1\n        return total\n",
+    "reference_code": "def solve(numbers):\n    total = 0\n    for n in numbers:\n        total += n * 1\n    return total\n",
+    "fault_line": 5,
+    "visible_tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            4,
+            5
+          ]
+        ],
+        "expected": 9
+      }
+    ],
+    "heldout_tests": [
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            -2,
+            5,
+            1
+          ]
+        ],
+        "expected": 4
+      }
+    ],
+    "explanation": "The return inside the loop exits after the first value. Return after the loop finishes.",
+    "split": "evaluation",
+    "provenance": "AI-assisted authored synthetic novice-style task; not a student submission"
+  },
+  {
+    "id": "ret_17",
+    "category": "return",
+    "title": "Scaled list sum (2)",
+    "specification": "Return 2 times the sum of all list values. Empty lists return 0.",
+    "function": "solve",
+    "buggy_code": "def solve(numbers):\n    total = 0\n    for n in numbers:\n        total += n * 2\n        return total\n",
+    "reference_code": "def solve(numbers):\n    total = 0\n    for n in numbers:\n        total += n * 2\n    return total\n",
+    "fault_line": 5,
+    "visible_tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 12
+      },
+      {
+        "args": [
+          [
+            4,
+            5
+          ]
+        ],
+        "expected": 18
+      }
+    ],
+    "heldout_tests": [
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            -2,
+            5,
+            1
+          ]
+        ],
+        "expected": 8
+      }
+    ],
+    "explanation": "The return inside the loop exits after the first value. Return after the loop finishes.",
+    "split": "evaluation",
+    "provenance": "AI-assisted authored synthetic novice-style task; not a student submission"
+  },
+  {
+    "id": "ret_18",
+    "category": "return",
+    "title": "Scaled list sum (3)",
+    "specification": "Return 3 times the sum of all list values. Empty lists return 0.",
+    "function": "solve",
+    "buggy_code": "def solve(numbers):\n    total = 0\n    for n in numbers:\n        total += n * 3\n        return total\n",
+    "reference_code": "def solve(numbers):\n    total = 0\n    for n in numbers:\n        total += n * 3\n    return total\n",
+    "fault_line": 5,
+    "visible_tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 18
+      },
+      {
+        "args": [
+          [
+            4,
+            5
+          ]
+        ],
+        "expected": 27
+      }
+    ],
+    "heldout_tests": [
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            -2,
+            5,
+            1
+          ]
+        ],
+        "expected": 12
+      }
+    ],
+    "explanation": "The return inside the loop exits after the first value. Return after the loop finishes.",
+    "split": "evaluation",
+    "provenance": "AI-assisted authored synthetic novice-style task; not a student submission"
+  },
+  {
+    "id": "ret_19",
+    "category": "return",
+    "title": "Scaled list sum (4)",
+    "specification": "Return 4 times the sum of all list values. Empty lists return 0.",
+    "function": "solve",
+    "buggy_code": "def solve(numbers):\n    total = 0\n    for n in numbers:\n        total += n * 4\n        return total\n",
+    "reference_code": "def solve(numbers):\n    total = 0\n    for n in numbers:\n        total += n * 4\n    return total\n",
+    "fault_line": 5,
+    "visible_tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 24
+      },
+      {
+        "args": [
+          [
+            4,
+            5
+          ]
+        ],
+        "expected": 36
+      }
+    ],
+    "heldout_tests": [
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            -2,
+            5,
+            1
+          ]
+        ],
+        "expected": 16
+      }
+    ],
+    "explanation": "The return inside the loop exits after the first value. Return after the loop finishes.",
+    "split": "evaluation",
+    "provenance": "AI-assisted authored synthetic novice-style task; not a student submission"
+  },
+  {
+    "id": "ret_20",
+    "category": "return",
+    "title": "Scaled list sum (5)",
+    "specification": "Return 5 times the sum of all list values. Empty lists return 0.",
+    "function": "solve",
+    "buggy_code": "def solve(numbers):\n    total = 0\n    for n in numbers:\n        total += n * 5\n        return total\n",
+    "reference_code": "def solve(numbers):\n    total = 0\n    for n in numbers:\n        total += n * 5\n    return total\n",
+    "fault_line": 5,
+    "visible_tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 30
+      },
+      {
+        "args": [
+          [
+            4,
+            5
+          ]
+        ],
+        "expected": 45
+      }
+    ],
+    "heldout_tests": [
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            -2,
+            5,
+            1
+          ]
+        ],
+        "expected": 20
+      }
+    ],
+    "explanation": "The return inside the loop exits after the first value. Return after the loop finishes.",
+    "split": "development",
+    "provenance": "AI-assisted authored synthetic novice-style task; not a student submission"
+  },
+  {
+    "id": "var_21",
+    "category": "variable",
+    "title": "Sum integer quotients (2)",
+    "specification": "Sum n // 2 for every integer n in the list. Empty lists return 0.",
+    "function": "solve",
+    "buggy_code": "def solve(numbers):\n    total = 0\n    for n in numbers:\n        value = n // 2\n        total += n\n    return total\n",
+    "reference_code": "def solve(numbers):\n    total = 0\n    for n in numbers:\n        value = n // 2\n        total += value\n    return total\n",
+    "fault_line": 5,
+    "visible_tests": [
+      {
+        "args": [
+          [
+            6,
+            12
+          ]
+        ],
+        "expected": 9
+      },
+      {
+        "args": [
+          [
+            9,
+            3
+          ]
+        ],
+        "expected": 5
+      }
+    ],
+    "heldout_tests": [
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0,
+            -6,
+            4
+          ]
+        ],
+        "expected": -1
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            4
+          ]
+        ],
+        "expected": 4
+      }
+    ],
+    "explanation": "The loop computes value but adds the untransformed input. Accumulate value instead.",
+    "split": "evaluation",
+    "provenance": "AI-assisted authored synthetic novice-style task; not a student submission"
+  },
+  {
+    "id": "var_22",
+    "category": "variable",
+    "title": "Sum integer quotients (3)",
+    "specification": "Sum n // 3 for every integer n in the list. Empty lists return 0.",
+    "function": "solve",
+    "buggy_code": "def solve(numbers):\n    total = 0\n    for n in numbers:\n        value = n // 3\n        total += n\n    return total\n",
+    "reference_code": "def solve(numbers):\n    total = 0\n    for n in numbers:\n        value = n // 3\n        total += value\n    return total\n",
+    "fault_line": 5,
+    "visible_tests": [
+      {
+        "args": [
+          [
+            6,
+            12
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            9,
+            3
+          ]
+        ],
+        "expected": 4
+      }
+    ],
+    "heldout_tests": [
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0,
+            -6,
+            4
+          ]
+        ],
+        "expected": -1
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            4
+          ]
+        ],
+        "expected": 2
+      }
+    ],
+    "explanation": "The loop computes value but adds the untransformed input. Accumulate value instead.",
+    "split": "evaluation",
+    "provenance": "AI-assisted authored synthetic novice-style task; not a student submission"
+  },
+  {
+    "id": "var_23",
+    "category": "variable",
+    "title": "Sum integer quotients (4)",
+    "specification": "Sum n // 4 for every integer n in the list. Empty lists return 0.",
+    "function": "solve",
+    "buggy_code": "def solve(numbers):\n    total = 0\n    for n in numbers:\n        value = n // 4\n        total += n\n    return total\n",
+    "reference_code": "def solve(numbers):\n    total = 0\n    for n in numbers:\n        value = n // 4\n        total += value\n    return total\n",
+    "fault_line": 5,
+    "visible_tests": [
+      {
+        "args": [
+          [
+            6,
+            12
+          ]
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          [
+            9,
+            3
+          ]
+        ],
+        "expected": 2
+      }
+    ],
+    "heldout_tests": [
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0,
+            -6,
+            4
+          ]
+        ],
+        "expected": -1
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            4
+          ]
+        ],
+        "expected": 1
+      }
+    ],
+    "explanation": "The loop computes value but adds the untransformed input. Accumulate value instead.",
+    "split": "evaluation",
+    "provenance": "AI-assisted authored synthetic novice-style task; not a student submission"
+  },
+  {
+    "id": "var_24",
+    "category": "variable",
+    "title": "Sum integer quotients (5)",
+    "specification": "Sum n // 5 for every integer n in the list. Empty lists return 0.",
+    "function": "solve",
+    "buggy_code": "def solve(numbers):\n    total = 0\n    for n in numbers:\n        value = n // 5\n        total += n\n    return total\n",
+    "reference_code": "def solve(numbers):\n    total = 0\n    for n in numbers:\n        value = n // 5\n        total += value\n    return total\n",
+    "fault_line": 5,
+    "visible_tests": [
+      {
+        "args": [
+          [
+            6,
+            12
+          ]
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          [
+            9,
+            3
+          ]
+        ],
+        "expected": 1
+      }
+    ],
+    "heldout_tests": [
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0,
+            -6,
+            4
+          ]
+        ],
+        "expected": -2
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            4
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "explanation": "The loop computes value but adds the untransformed input. Accumulate value instead.",
+    "split": "evaluation",
+    "provenance": "AI-assisted authored synthetic novice-style task; not a student submission"
+  },
+  {
+    "id": "var_25",
+    "category": "variable",
+    "title": "Sum integer quotients (6)",
+    "specification": "Sum n // 6 for every integer n in the list. Empty lists return 0.",
+    "function": "solve",
+    "buggy_code": "def solve(numbers):\n    total = 0\n    for n in numbers:\n        value = n // 6\n        total += n\n    return total\n",
+    "reference_code": "def solve(numbers):\n    total = 0\n    for n in numbers:\n        value = n // 6\n        total += value\n    return total\n",
+    "fault_line": 5,
+    "visible_tests": [
+      {
+        "args": [
+          [
+            6,
+            12
+          ]
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          [
+            9,
+            3
+          ]
+        ],
+        "expected": 1
+      }
+    ],
+    "heldout_tests": [
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0,
+            -6,
+            4
+          ]
+        ],
+        "expected": -1
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            4
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "explanation": "The loop computes value but adds the untransformed input. Accumulate value instead.",
+    "split": "development",
+    "provenance": "AI-assisted authored synthetic novice-style task; not a student submission"
+  }
+]

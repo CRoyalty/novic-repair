@@ -1,0 +1,37 @@
+test_bootstrap_has_samples_but_no_answer_keys (test_system.HttpTests.test_bootstrap_has_samples_but_no_answer_keys) ... ok
+test_demo_endpoint_returns_checks (test_system.HttpTests.test_demo_endpoint_returns_checks) ... ok
+test_frontend_assets_are_served (test_system.HttpTests.test_frontend_assets_are_served) ... ok
+test_model_settings_response_does_not_return_key (test_system.HttpTests.test_model_settings_response_does_not_return_key) ... ok
+test_request_without_local_token_is_denied (test_system.HttpTests.test_request_without_local_token_is_denied) ... ok
+test_all_provider_requests_use_documented_shapes (test_system.ProviderTests.test_all_provider_requests_use_documented_shapes) ... ok
+test_all_provider_responses_are_normalized (test_system.ProviderTests.test_all_provider_responses_are_normalized) ... ok
+test_credential_never_enters_output_metadata (test_system.ProviderTests.test_credential_never_enters_output_metadata) ... ok
+test_http_failure_does_not_silently_use_demo (test_system.ProviderTests.test_http_failure_does_not_silently_use_demo) ... ok
+test_missing_key_is_an_explicit_error (test_system.ProviderTests.test_missing_key_is_an_explicit_error) ... ok
+test_analysis_excludes_demos_and_prepared_prompts (test_system.WorkflowTests.test_analysis_excludes_demos_and_prepared_prompts) ... ok
+test_authored_data_reference_and_fault_checks (test_system.WorkflowTests.test_authored_data_reference_and_fault_checks) ... ok
+test_context_only_condition_contains_code_not_task (test_system.WorkflowTests.test_context_only_condition_contains_code_not_task) ... ok
+test_custom_code_is_accepted (test_system.WorkflowTests.test_custom_code_is_accepted) ... ok
+test_custom_function_keeps_its_name (test_system.WorkflowTests.test_custom_function_keeps_its_name) ... ok
+test_demo_does_not_pretend_to_fix_custom_code (test_system.WorkflowTests.test_demo_does_not_pretend_to_fix_custom_code) ... ok
+test_infinite_loop_has_a_budget (test_system.WorkflowTests.test_infinite_loop_has_a_budget) ... ok
+test_input_size_is_bounded (test_system.WorkflowTests.test_input_size_is_bounded) ... ok
+test_live_action_can_repair_custom_function_via_mock (test_system.WorkflowTests.test_live_action_can_repair_custom_function_via_mock) ... ok
+test_malformed_model_response_is_rejected (test_system.WorkflowTests.test_malformed_model_response_is_rejected) ... ok
+test_modified_sample_loses_reference_and_hidden_tests (test_system.WorkflowTests.test_modified_sample_loses_reference_and_hidden_tests) ... ok
+test_no_reference_or_hidden_test_leak (test_system.WorkflowTests.test_no_reference_or_hidden_test_leak) ... ok
+test_no_tests_is_unknown_not_success (test_system.WorkflowTests.test_no_tests_is_unknown_not_success) ... ok
+test_primary_comparison_keeps_instructions_constant (test_system.WorkflowTests.test_primary_comparison_keeps_instructions_constant) ... ok
+test_prompt_comparison_does_not_call_provider (test_system.WorkflowTests.test_prompt_comparison_does_not_call_provider) ... ok
+test_reference_demo_has_honest_source (test_system.WorkflowTests.test_reference_demo_has_honest_source) ... ok
+test_response_can_request_more_context (test_system.WorkflowTests.test_response_can_request_more_context) ... ok
+test_script_checks_are_reported_as_unsupported (test_system.WorkflowTests.test_script_checks_are_reported_as_unsupported) ... ok
+test_secondary_comparison_keeps_context_constant (test_system.WorkflowTests.test_secondary_comparison_keeps_context_constant) ... ok
+test_short_scripts_are_accepted_for_model_prompt (test_system.WorkflowTests.test_short_scripts_are_accepted_for_model_prompt) ... ok
+test_syntax_error_is_clear (test_system.WorkflowTests.test_syntax_error_is_clear) ... ok
+test_unsafe_syntax_is_not_executed (test_system.WorkflowTests.test_unsafe_syntax_is_not_executed) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 0.546s
+
+OK

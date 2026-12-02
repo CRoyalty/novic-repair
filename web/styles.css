@@ -1,0 +1,143 @@
+/* Page structure and shared typography. */
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #262339;
+  background: #f8f7fc;
+  --purple: #6e51dc;
+  --muted: #625e74;
+  --border: #ddd8ea;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { 
+  margin: 0; 
+}
+button, input, select, textarea { font: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: wait; opacity: 0.6; }
+a { color: var(--purple); }
+p { line-height: 1.65; }
+label { display: block; margin: 16px 0 9px; font-size: 14px; font-weight: 700; }
+h1 { font-size: clamp(36px, 4vw, 54px); line-height: 1.12; letter-spacing: -1.7px; margin: 12px 0 18px; }
+h2 { font-size: 22px; line-height: 1.3; margin: 0 0 16px; }
+h3 { font-size: 16px; margin: 25px 0 10px; }
+input, select, textarea {
+  width: 100%;
+  border: 1px solid #c8c1dc;
+  background: #fff;
+  color: #292537;
+  border-radius: 9px;
+  padding: 13px 14px;
+  line-height: 1.5;
+}
+textarea { resize: vertical; min-height: 100px; }
+input:focus, select:focus, textarea:focus, button:focus-visible, summary:focus-visible {
+  outline: 3px solid #c9bdf7;
+  outline-offset: 2px;
+}
+code { font-family: "SFMono-Regular", Consolas, monospace; }
+.page-width { max-width: 1330px; padding: 0 38px; margin: 0 auto; }
+.eyebrow { font-size: 12px; font-weight: 700; letter-spacing: 0.8px; color: var(--purple); }
+.hint { font-size: 13px; color: var(--muted); line-height: 1.6; }
+
+/* Header and navigation. */
+.site-header { background: #fff; border-bottom: 1px solid var(--border); }
+.header-inner { display: flex; justify-content: space-between; align-items: center; gap: 25px; padding-top: 18px; padding-bottom: 22px; }
+.brand { font-size: 25px; font-weight: 700; color: #292339; text-decoration: none; }
+.brand span { display: block; font-size: 12px; font-weight: 400; color: var(--muted); margin-top: 5px; }
+nav { display: flex; flex-wrap: wrap; gap: 7px; }
+.nav-button { border: 0; background: transparent; padding: 12px 15px; border-radius: 8px; color: var(--muted); font-weight: 700; font-size: 14px; }
+.nav-button.active { background: #eee8ff; color: #593bbb; }
+.connection-status { font-size: 13px; color: var(--muted); margin: 20px 0 0; }
+.intro { margin: 43px 0 30px; max-width: 740px; }
+.intro > p:last-child { max-width: 650px; color: var(--muted); font-size: 17px; }
+.intro.compact { max-width: 950px; }
+.intro.compact h1 { font-size: 42px; }
+
+/* Main learner flow. */
+.sample-picker { padding: 17px 21px; border: 1px solid var(--border); background: #f0ecfa; border-radius: 10px; margin-bottom: 24px; }
+summary { cursor: pointer; font-weight: 700; color: #5b3bb9; line-height: 1.5; }
+.inline-fields { display: flex; align-items: center; gap: 13px; flex-wrap: wrap; }
+.inline-fields select { flex: 1; min-width: 200px; }
+.inline-fields label { margin: 0; }
+.workspace { display: grid; grid-template-columns: 1fr 1fr; gap: 27px; align-items: start; }
+.editor-section, .result-section, .panel { border: 1px solid var(--border); border-radius: 14px; padding: 29px; background: #fff; }
+.editor-section h2:not(:first-child) { margin-top: 32px; }
+.code-editor, .small-code { font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; font-size: 15px; tab-size: 4; white-space: pre; overflow-wrap: normal; }
+.code-editor { min-height: 285px; background: #fbfaff; }
+.context-editor { min-height: 120px; }
+.small-code { min-height: 135px; }
+.examples-details, #manual-panel { border-top: 1px solid var(--border); margin-top: 22px; padding-top: 20px; }
+.example-row { display: grid; grid-template-columns: 1fr 1fr auto; gap: 9px; align-items: end; }
+.example-row label { font-size: 12px; }
+.example-row button { border: 0; background: none; color: #a2334a; padding: 13px 6px; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+.button { border: 1px solid var(--purple); padding: 13px 18px; border-radius: 8px; font-size: 14px; line-height: 1.4; font-weight: 700; }
+.button.primary { background: var(--purple); color: white; }
+.button.secondary { background: white; color: #6141c3; }
+.text-button { background: transparent; border: 0; color: #5e3bbd; padding: 12px 0; text-align: left; font-size: 13px; font-weight: 700; }
+.empty-result { text-align: center; padding: 90px 10px; color: var(--muted); }
+.empty-result h2 { color: #38304d; }
+.empty-symbol { font-family: monospace; color: #a68edb; font-size: 48px; padding-bottom: 24px; }
+.result-section { min-height: 480px; }
+.source-label { padding: 9px 12px; background: #f1edfb; border-radius: 6px; font-size: 12px; color: #62469f; }
+.code-heading { display: flex; justify-content: space-between; align-items: end; gap: 15px; }
+pre { background: #191b29; color: #e6e7f3; padding: 20px; border-radius: 8px; font-family: "SFMono-Regular", Consolas, monospace; font-size: 15px; line-height: 1.7; overflow-x: auto; white-space: pre; tab-size: 4; }
+.explanation { white-space: pre-line; }
+.verification { padding: 15px 17px; background: #eaf5f2; border-left: 3px solid #218375; font-size: 14px; line-height: 1.6; margin: 20px 0; }
+.verification.unknown { background: #faf2df; border-color: #bb861a; }
+.diff { font-size: 13px; }
+.message { padding: 13px 15px; border-radius: 7px; background: #eee8fd; color: #4f3591; font-size: 14px; line-height: 1.6; }
+.message.error { color: #8d2443; background: #fff0f3; }
+.connection-panel { max-width: 760px; }
+.connection-panel > .button { margin-top: 15px; }
+.connection-panel details { margin-top: 25px; }
+.comparison-results { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 24px; }
+.comparison-card { border: 1px solid var(--border); border-radius: 12px; background: #fff; padding: 25px; min-width: 0; }
+.comparison-card textarea { min-height: 330px; font-size: 13px; }
+.comparison-card pre { font-size: 13px; }
+#export-comparison { margin-top: 22px; }
+.site-footer { margin-top: 60px; padding-top: 20px; padding-bottom: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 12px; }
+
+/* The same workflow stays readable on a phone. */
+@media (max-width: 850px) {
+  .page-width { padding-left: 20px; padding-right: 20px; }
+  .header-inner { flex-direction: column; align-items: start; }
+  .workspace, .comparison-results { grid-template-columns: 1fr; }
+  .editor-section, .result-section, .panel { padding: 22px; }
+  .intro { margin-top: 30px; }
+  .empty-result { padding: 30px 10px; }
+  .example-row { grid-template-columns: 1fr; }
+}
+
+
+/* Background image only in the header */
+body {
+    background: #f8f7fc;
+}
+
+.site-header {
+    background-image: url("./background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Background image for the footer */
+
+/* Make footer background full width */
+.site-footer {
+    position: relative;
+    width: 100vw;
+    max-width: none;
+    margin-left: calc(50% - 50vw);
+    margin-right: 0;
+    background-image: url("./background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    text-align: center;
+
+
+}

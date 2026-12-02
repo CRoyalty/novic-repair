@@ -1,0 +1,11 @@
+{
+  "provider": "openai",
+  "model": "not-selected",
+  "comparison": "context",
+  "repeats": 3,
+  "planned_jobs": 120,
+  "live_requested": false,
+  "completed_jobs": 120,
+  "status": "completed",
+  "limitations": "25 variants from five template families; no student data."
+}

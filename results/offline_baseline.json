@@ -1,0 +1,1950 @@
+[
+  {
+    "record_version": 2,
+    "timestamp_utc": "2026-10-28T20:52:15.879808+00:00",
+    "task_id": "acc_01",
+    "category": "accumulator",
+    "split": "evaluation",
+    "dataset_origin": "authored_synthetic",
+    "source": "mutation_baseline",
+    "condition": null,
+    "factors": null,
+    "prompt_version": "context-preservation-v2",
+    "task_sha256": "61a5564edb3b13585cff98b356bb4889673b81c5fa88082c9d3962bb7ae74eef",
+    "original_code": "def solve(numbers):\n    count = 0\n    for n in numbers:\n        if n % 2 == 0:\n            count = 1\n    return count\n",
+    "response": {
+      "repaired_code": "def solve(numbers):\n    count = 0\n    for n in numbers:\n        if n % 2 == 0:\n            count += 1\n    return count\n",
+      "faulty_line": null,
+      "explanation": "A deterministic mutation search selected the smallest line edit passing visible examples. This is not LLM feedback.",
+      "candidate_count": 8,
+      "visible_candidates_passing": 1,
+      "latency_seconds": 0.003191,
+      "source": "mutation_baseline"
+    },
+    "visible": {
+      "passed": 2,
+      "total": 2,
+      "all_passed": true,
+      "tests": [
+        {
+          "passed": true,
+          "actual": 2,
+          "expected": 2,
+          "args": [
+            [
+              2,
+              4,
+              5
+            ]
+          ]
+        },
+        {
+          "passed": true,
+          "actual": 0,
+          "expected": 0,
+          "args": [
+            [
+              1,
+              3,
+              7
+            ]
+          ]
+        }
+      ],
+      "status": "tested"
+    },
+    "heldout": {
+      "passed": 3,
+      "total": 3,
+      "all_passed": true,
+      "tests": [
+        {
+          "passed": true,
+          "actual": 0,
+          "expected": 0,
+          "args": [
+            []
+          ]
+        },
+        {
+          "passed": true,
+          "actual": 3,
+          "expected": 3,
+          "args": [
+            [
+              0,
+              -2,
+              5,
+              6
+            ]
+          ]
+        },
+        {
+          "passed": true,
+          "actual": 3,
+          "expected": 3,
+          "args": [
+            [
+              8,
+              8,
+              8
+            ]
+          ]
+        }
+      ],
+      "status": "tested"
+    },
+    "model_metadata": {},
+    "changed_lines": 2,
+    "ast_type_similarity": 0.9491525423728814,
+    "diff": "--- original\n+++ repair\n@@ -2,5 +2,5 @@\n     count = 0\n     for n in numbers:\n         if n % 2 == 0:\n-            count = 1\n+            count += 1\n     return count",
+    "localization_correct": null,
+    "human_preservation_score": null,
+    "human_explanation_score": null
+  },
+  {
+    "record_version": 2,
+    "timestamp_utc": "2026-10-28T20:52:15.884161+00:00",
+    "task_id": "acc_02",
+    "category": "accumulator",
+    "split": "evaluation",
+    "dataset_origin": "authored_synthetic",
+    "source": "mutation_baseline",
+    "condition": null,
+    "factors": null,
+    "prompt_version": "context-preservation-v2",
+    "task_sha256": "18e21a23df0862e5e3f1c4bc6c0e9ed13b9282dcf9e3737fb341b280e6a09478",
+    "original_code": "def solve(numbers):\n    count = 0\n    for n in numbers:\n        if n % 3 == 0:\n            count = 1\n    return count\n",
+    "response": {
+      "repaired_code": "def solve(numbers):\n    count = 0\n    for n in numbers:\n        if n % 3 == 0:\n            count = 1\n    return count\n",
+      "faulty_line": null,
+      "explanation": "A deterministic mutation search selected the smallest line edit passing visible examples. This is not LLM feedback.",
+      "candidate_count": 8,
+      "visible_candidates_passing": 3,
+      "latency_seconds": 0.003124,
+      "source": "mutation_baseline"
+    },
+    "visible": {
+      "passed": 2,
+      "total": 2,
+      "all_passed": true,
+      "tests": [
+        {
+          "passed": true,
+          "actual": 0,
+          "expected": 0,
+          "args": [
+            [
+              2,
+              4,
+              5
+            ]
+          ]
+        },
+        {
+          "passed": true,
+          "actual": 1,
+          "expected": 1,
+          "args": [
+            [
+              1,
+              3,
+              7
+            ]
+          ]
+        }
+      ],
+      "status": "tested"
+    },
+    "heldout": {
+      "passed": 2,
+      "total": 3,
+      "all_passed": false,
+      "tests": [
+        {
+          "passed": true,
+          "actual": 0,
+          "expected": 0,
+          "args": [
+            []
+          ]
+        },
+        {
+          "passed": false,
+          "actual": 1,
+          "expected": 2,
+          "args": [
+            [
+              0,
+              -2,
+              5,
+              6
+            ]
+          ]
+        },
+        {
+          "passed": true,
+          "actual": 0,
+          "expected": 0,
+          "args": [
+            [
+              8,
+              8,
+              8
+            ]
+          ]
+        }
+      ],
+      "status": "tested"
+    },
+    "model_metadata": {},
+    "changed_lines": 0,
+    "ast_type_similarity": 1.0,
+    "diff": "",
+    "localization_correct": null,
+    "human_preservation_score": null,
+    "human_explanation_score": null
+  },
+  {
+    "record_version": 2,
+    "timestamp_utc": "2026-10-28T20:52:15.888751+00:00",
+    "task_id": "acc_03",
+    "category": "accumulator",
+    "split": "evaluation",
+    "dataset_origin": "authored_synthetic",
+    "source": "mutation_baseline",
+    "condition": null,
+    "factors": null,
+    "prompt_version": "context-preservation-v2",
+    "task_sha256": "339d7ee2f9697e9c68bb66e1d88a70c9f7fdd54abca617cf193ccfa6fd15c486",
+    "original_code": "def solve(numbers):\n    count = 0\n    for n in numbers:\n        if n % 4 == 0:\n            count = 1\n    return count\n",
+    "response": {
+      "repaired_code": "def solve(numbers):\n    count = 0\n    for n in numbers:\n        if n % 4 == 0:\n            count = 1\n    return count\n",
+      "faulty_line": null,
+      "explanation": "A deterministic mutation search selected the smallest line edit passing visible examples. This is not LLM feedback.",
+      "candidate_count": 8,
+      "visible_candidates_passing": 3,
+      "latency_seconds": 0.003449,
+      "source": "mutation_baseline"
+    },
+    "visible": {
+      "passed": 2,
+      "total": 2,
+      "all_passed": true,
+      "tests": [
+        {
+          "passed": true,
+          "actual": 1,
+          "expected": 1,
+          "args": [
+            [
+              2,
+              4,
+              5
+            ]
+          ]
+        },
+        {
+          "passed": true,
+          "actual": 0,
+          "expected": 0,
+          "args": [
+            [
+              1,
+              3,
+              7
+            ]
+          ]
+        }
+      ],
+      "status": "tested"
+    },
+    "heldout": {
+      "passed": 2,
+      "total": 3,
+      "all_passed": false,
+      "tests": [
+        {
+          "passed": true,
+          "actual": 0,
+          "expected": 0,
+          "args": [
+            []
+          ]
+        },
+        {
+          "passed": true,
+          "actual": 1,
+          "expected": 1,
+          "args": [
+            [
+              0,
+              -2,
+              5,
+              6
+            ]
+          ]
+        },
+        {
+          "passed": false,
+          "actual": 1,
+          "expected": 3,
+          "args": [
+            [
+              8,
+              8,
+              8
+            ]
+          ]
+        }
+      ],
+      "status": "tested"
+    },
+    "model_metadata": {},
+    "changed_lines": 0,
+    "ast_type_similarity": 1.0,
+    "diff": "",
+    "localization_correct": null,
+    "human_preservation_score": null,
+    "human_explanation_score": null
+  },
+  {
+    "record_version": 2,
+    "timestamp_utc": "2026-10-28T20:52:15.893511+00:00",
+    "task_id": "acc_04",
+    "category": "accumulator",
+    "split": "evaluation",
+    "dataset_origin": "authored_synthetic",
+    "source": "mutation_baseline",
+    "condition": null,
+    "factors": null,
+    "prompt_version": "context-preservation-v2",
+    "task_sha256": "3c5c1f3250be597b614bddb6d7881aa8f239d6c35c1c87e22a2acac92ce39aa6",
+    "original_code": "def solve(numbers):\n    count = 0\n    for n in numbers:\n        if n % 5 == 0:\n            count = 1\n    return count\n",
+    "response": {
+      "repaired_code": "def solve(numbers):\n    count = 0\n    for n in numbers:\n        if n % 5 == 0:\n            count = 1\n    return count\n",
+      "faulty_line": null,
+      "explanation": "A deterministic mutation search selected the smallest line edit passing visible examples. This is not LLM feedback.",
+      "candidate_count": 8,
+      "visible_candidates_passing": 3,
+      "latency_seconds": 0.003616,
+      "source": "mutation_baseline"
+    },
+    "visible": {
+      "passed": 2,
+      "total": 2,
+      "all_passed": true,
+      "tests": [
+        {
+          "passed": true,
+          "actual": 1,
+          "expected": 1,
+          "args": [
+            [
+              2,
+              4,
+              5
+            ]
+          ]
+        },
+        {
+          "passed": true,
+          "actual": 0,
+          "expected": 0,
+          "args": [
+            [
+              1,
+              3,
+              7
+            ]
+          ]
+        }
+      ],
+      "status": "tested"
+    },
+    "heldout": {
+      "passed": 2,
+      "total": 3,
+      "all_passed": false,
+      "tests": [
+        {
+          "passed": true,
+          "actual": 0,
+          "expected": 0,
+          "args": [
+            []
+          ]
+        },
+        {
+          "passed": false,
+          "actual": 1,
+          "expected": 2,
+          "args": [
+            [
+              0,
+              -2,
+              5,
+              6
+            ]
+          ]
+        },
+        {
+          "passed": true,
+          "actual": 0,
+          "expected": 0,
+          "args": [
+            [
+              8,
+              8,
+              8
+            ]
+          ]
+        }
+      ],
+      "status": "tested"
+    },
+    "model_metadata": {},
+    "changed_lines": 0,
+    "ast_type_similarity": 1.0,
+    "diff": "",
+    "localization_correct": null,
+    "human_preservation_score": null,
+    "human_explanation_score": null
+  },
+  {
+    "record_version": 2,
+    "timestamp_utc": "2026-10-28T20:52:15.898206+00:00",
+    "task_id": "con_06",
+    "category": "condition",
+    "split": "evaluation",
+    "dataset_origin": "authored_synthetic",
+    "source": "mutation_baseline",
+    "condition": null,
+    "factors": null,
+    "prompt_version": "context-preservation-v2",
+    "task_sha256": "e3e092a33dede3dc31f945f3e3317c946482e1d069897081ec55ccd61d3eddc4",
+    "original_code": "def solve(numbers):\n    count = 0\n    for n in numbers:\n        if n > 0:\n            count += 1\n    return count\n",
+    "response": {
+      "repaired_code": "def solve(numbers):\n    count = 0\n    for n in numbers:\n        if n != 0:\n            count += 1\n    return count\n",
+      "faulty_line": null,
+      "explanation": "A deterministic mutation search selected the smallest line edit passing visible examples. This is not LLM feedback.",
+      "candidate_count": 7,
+      "visible_candidates_passing": 2,
+      "latency_seconds": 0.002645,
+      "source": "mutation_baseline"
+    },
+    "visible": {
+      "passed": 2,
+      "total": 2,
+      "all_passed": true,
+      "tests": [
+        {
+          "passed": true,
+          "actual": 2,
+          "expected": 2,
+          "args": [
+            [
+              -1,
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "passed": true,
+          "actual": 1,
+          "expected": 1,
+          "args": [
+            [
+              4
+            ]
+          ]
+        }
+      ],
+      "status": "tested"
+    },
+    "heldout": {
+      "passed": 1,
+      "total": 3,
+      "all_passed": false,
+      "tests": [
+        {
+          "passed": true,
+          "actual": 0,
+          "expected": 0,
+          "args": [
+            []
+          ]
+        },
+        {
+          "passed": false,
+          "actual": 0,
+          "expected": 2,
+          "args": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "passed": false,
+          "actual": 2,
+          "expected": 0,
+          "args": [
+            [
+              -2,
+              -1
+            ]
+          ]
+        }
+      ],
+      "status": "tested"
+    },
+    "model_metadata": {},
+    "changed_lines": 2,
+    "ast_type_similarity": 0.9629629629629629,
+    "diff": "--- original\n+++ repair\n@@ -1,6 +1,6 @@\n def solve(numbers):\n     count = 0\n     for n in numbers:\n-        if n > 0:\n+        if n != 0:\n             count += 1\n     return count",
+    "localization_correct": null,
+    "human_preservation_score": null,
+    "human_explanation_score": null
+  },
+  {
+    "record_version": 2,
+    "timestamp_utc": "2026-10-28T20:52:15.901967+00:00",
+    "task_id": "con_07",
+    "category": "condition",
+    "split": "evaluation",
+    "dataset_origin": "authored_synthetic",
+    "source": "mutation_baseline",
+    "condition": null,
+    "factors": null,
+    "prompt_version": "context-preservation-v2",
+    "task_sha256": "012df5e9137ed9154969579de623aee97e90265f26ba4405c9ddf6b0cdbfd078",
+    "original_code": "def solve(numbers):\n    count = 0\n    for n in numbers:\n        if n > 5:\n            count += 1\n    return count\n",
+    "response": {
+      "repaired_code": "def solve(numbers):\n    count = 0\n    for n in numbers:\n        if n != 5:\n            count += 1\n    return count\n",
+      "faulty_line": null,
+      "explanation": "A deterministic mutation search selected the smallest line edit passing visible examples. This is not LLM feedback.",
+      "candidate_count": 7,
+      "visible_candidates_passing": 2,
+      "latency_seconds": 0.00261,
+      "source": "mutation_baseline"
+    },
+    "visible": {
+      "passed": 2,
+      "total": 2,
+      "all_passed": true,
+      "tests": [
+        {
+          "passed": true,
+          "actual": 2,
+          "expected": 2,
+          "args": [
+            [
+              4,
+              5,
+              6
+            ]
+          ]
+        },
+        {
+          "passed": true,
+          "actual": 1,
+          "expected": 1,
+          "args": [
+            [
+              9
+            ]
+          ]
+        }
+      ],
+      "status": "tested"
+    },
+    "heldout": {
+      "passed": 1,
+      "total": 3,
+      "all_passed": false,
+      "tests": [
+        {
+          "passed": true,
+          "actual": 0,
+          "expected": 0,
+          "args": [
+            []
+          ]
+        },
+        {
+          "passed": false,
+          "actual": 0,
+          "expected": 2,
+          "args": [
+            [
+              5,
+              5
+            ]
+          ]
+        },
+        {
+          "passed": false,
+          "actual": 2,
+          "expected": 0,
+          "args": [
+            [
+              3,
+              4
+            ]
+          ]
+        }
+      ],
+      "status": "tested"
+    },
+    "model_metadata": {},
+    "changed_lines": 2,
+    "ast_type_similarity": 0.9629629629629629,
+    "diff": "--- original\n+++ repair\n@@ -1,6 +1,6 @@\n def solve(numbers):\n     count = 0\n     for n in numbers:\n-        if n > 5:\n+        if n != 5:\n             count += 1\n     return count",
+    "localization_correct": null,
+    "human_preservation_score": null,
+    "human_explanation_score": null
+  },
+  {
+    "record_version": 2,
+    "timestamp_utc": "2026-10-28T20:52:15.907547+00:00",
+    "task_id": "con_08",
+    "category": "condition",
+    "split": "evaluation",
+    "dataset_origin": "authored_synthetic",
+    "source": "mutation_baseline",
+    "condition": null,
+    "factors": null,
+    "prompt_version": "context-preservation-v2",
+    "task_sha256": "2d91042132cba5a5db9d754c427f0dbee287e456bb4c6cc9340a1e83eaab793d",
+    "original_code": "def solve(numbers):\n    count = 0\n    for n in numbers:\n        if n > 10:\n            count += 1\n    return count\n",
+    "response": {
+      "repaired_code": "def solve(numbers):\n    count = 0\n    for n in numbers:\n        if n != 10:\n            count += 1\n    return count\n",
+      "faulty_line": null,
+      "explanation": "A deterministic mutation search selected the smallest line edit passing visible examples. This is not LLM feedback.",
+      "candidate_count": 7,
+      "visible_candidates_passing": 2,
+      "latency_seconds": 0.004514,
+      "source": "mutation_baseline"
+    },
+    "visible": {
+      "passed": 2,
+      "total": 2,
+      "all_passed": true,
+      "tests": [
+        {
+          "passed": true,
+          "actual": 2,
+          "expected": 2,
+          "args": [
+            [
+              9,
+              10,
+              11
+            ]
+          ]
+        },
+        {
+          "passed": true,
+          "actual": 1,
+          "expected": 1,
+          "args": [
+            [
+              14
+            ]
+          ]
+        }
+      ],
+      "status": "tested"
+    },
+    "heldout": {
+      "passed": 1,
+      "total": 3,
+      "all_passed": false,
+      "tests": [
+        {
+          "passed": true,
+          "actual": 0,
+          "expected": 0,
+          "args": [
+            []
+          ]
+        },
+        {
+          "passed": false,
+          "actual": 0,
+          "expected": 2,
+          "args": [
+            [
+              10,
+              10
+            ]
+          ]
+        },
+        {
+          "passed": false,
+          "actual": 2,
+          "expected": 0,
+          "args": [
+            [
+              8,
+              9
+            ]
+          ]
+        }
+      ],
+      "status": "tested"
+    },
+    "model_metadata": {},
+    "changed_lines": 2,
+    "ast_type_similarity": 0.9629629629629629,
+    "diff": "--- original\n+++ repair\n@@ -1,6 +1,6 @@\n def solve(numbers):\n     count = 0\n     for n in numbers:\n-        if n > 10:\n+        if n != 10:\n             count += 1\n     return count",
+    "localization_correct": null,
+    "human_preservation_score": null,
+    "human_explanation_score": null
+  },
+  {
+    "record_version": 2,
+    "timestamp_utc": "2026-10-28T20:52:15.912034+00:00",
+    "task_id": "con_09",
+    "category": "condition",
+    "split": "evaluation",
+    "dataset_origin": "authored_synthetic",
+    "source": "mutation_baseline",
+    "condition": null,
+    "factors": null,
+    "prompt_version": "context-preservation-v2",
+    "task_sha256": "473b6a129c23e162f2faa4ae8e69ca7313ea38a3c7030d8e98ff7ac9a358ad15",
+    "original_code": "def solve(numbers):\n    count = 0\n    for n in numbers:\n        if n > 15:\n            count += 1\n    return count\n",
+    "response": {
+      "repaired_code": "def solve(numbers):\n    count = 0\n    for n in numbers:\n        if n != 15:\n            count += 1\n    return count\n",
+      "faulty_line": null,
+      "explanation": "A deterministic mutation search selected the smallest line edit passing visible examples. This is not LLM feedback.",
+      "candidate_count": 7,
+      "visible_candidates_passing": 2,
+      "latency_seconds": 0.002999,
+      "source": "mutation_baseline"
+    },
+    "visible": {
+      "passed": 2,
+      "total": 2,
+      "all_passed": true,
+      "tests": [
+        {
+          "passed": true,
+          "actual": 2,
+          "expected": 2,
+          "args": [
+            [
+              14,
+              15,
+              16
+            ]
+          ]
+        },
+        {
+          "passed": true,
+          "actual": 1,
+          "expected": 1,
+          "args": [
+            [
+              19
+            ]
+          ]
+        }
+      ],
+      "status": "tested"
+    },
+    "heldout": {
+      "passed": 1,
+      "total": 3,
+      "all_passed": false,
+      "tests": [
+        {
+          "passed": true,
+          "actual": 0,
+          "expected": 0,
+          "args": [
+            []
+          ]
+        },
+        {
+          "passed": false,
+          "actual": 0,
+          "expected": 2,
+          "args": [
+            [
+              15,
+              15
+            ]
+          ]
+        },
+        {
+          "passed": false,
+          "actual": 2,
+          "expected": 0,
+          "args": [
+            [
+              13,
+              14
+            ]
+          ]
+        }
+      ],
+      "status": "tested"
+    },
+    "model_metadata": {},
+    "changed_lines": 2,
+    "ast_type_similarity": 0.9629629629629629,
+    "diff": "--- original\n+++ repair\n@@ -1,6 +1,6 @@\n def solve(numbers):\n     count = 0\n     for n in numbers:\n-        if n > 15:\n+        if n != 15:\n             count += 1\n     return count",
+    "localization_correct": null,
+    "human_preservation_score": null,
+    "human_explanation_score": null
+  },
+  {
+    "record_version": 2,
+    "timestamp_utc": "2026-10-28T20:52:15.915545+00:00",
+    "task_id": "bou_11",
+    "category": "boundary",
+    "split": "evaluation",
+    "dataset_origin": "authored_synthetic",
+    "source": "mutation_baseline",
+    "condition": null,
+    "factors": null,
+    "prompt_version": "context-preservation-v2",
+    "task_sha256": "3ebd1c111f7f4bf673eb3fcc774e85b36aad70bb98fd4bbac10df57588640cbb",
+    "original_code": "def solve(n):\n    total = 0\n    for i in range(1, n):\n        total += i\n    return total\n",
+    "response": {
+      "repaired_code": "def solve(n):\n    total = 0\n    for i in range(1, n + 1):\n        total += i\n    return total\n",
+      "faulty_line": null,
+      "explanation": "A deterministic mutation search selected the smallest line edit passing visible examples. This is not LLM feedback.",
+      "candidate_count": 5,
+      "visible_candidates_passing": 1,
+      "latency_seconds": 0.001734,
+      "source": "mutation_baseline"
+    },
+    "visible": {
+      "passed": 2,
+      "total": 2,
+      "all_passed": true,
+      "tests": [
+        {
+          "passed": true,
+          "actual": 6,
+          "expected": 6,
+          "args": [
+            3
+          ]
+        },
+        {
+          "passed": true,
+          "actual": 15,
+          "expected": 15,
+          "args": [
+            5
+          ]
+        }
+      ],
+      "status": "tested"
+    },
+    "heldout": {
+      "passed": 3,
+      "total": 3,
+      "all_passed": true,
+      "tests": [
+        {
+          "passed": true,
+          "actual": 0,
+          "expected": 0,
+          "args": [
+            0
+          ]
+        },
+        {
+          "passed": true,
+          "actual": 1,
+          "expected": 1,
+          "args": [
+            1
+          ]
+        },
+        {
+          "passed": true,
+          "actual": 28,
+          "expected": 28,
+          "args": [
+            7
+          ]
+        }
+      ],
+      "status": "tested"
+    },
+    "model_metadata": {},
+    "changed_lines": 2,
+    "ast_type_similarity": 0.8727272727272727,
+    "diff": "--- original\n+++ repair\n@@ -1,5 +1,5 @@\n def solve(n):\n     total = 0\n-    for i in range(1, n):\n+    for i in range(1, n + 1):\n         total += i\n     return total",
+    "localization_correct": null,
+    "human_preservation_score": null,
+    "human_explanation_score": null
+  },
+  {
+    "record_version": 2,
+    "timestamp_utc": "2026-10-28T20:52:15.918212+00:00",
+    "task_id": "bou_12",
+    "category": "boundary",
+    "split": "evaluation",
+    "dataset_origin": "authored_synthetic",
+    "source": "mutation_baseline",
+    "condition": null,
+    "factors": null,
+    "prompt_version": "context-preservation-v2",
+    "task_sha256": "dd2d54242ecf2d13bdea71b82e6b5e53bd2981e12f08429b9cf514c1b616a9e0",
+    "original_code": "def solve(n):\n    total = 0\n    for i in range(1, n):\n        total += i * i\n    return total\n",
+    "response": {
+      "repaired_code": "def solve(n):\n    total = 0\n    for i in range(1, n + 1):\n        total += i * i\n    return total\n",
+      "faulty_line": null,
+      "explanation": "A deterministic mutation search selected the smallest line edit passing visible examples. This is not LLM feedback.",
+      "candidate_count": 4,
+      "visible_candidates_passing": 1,
+      "latency_seconds": 0.001435,
+      "source": "mutation_baseline"
+    },
+    "visible": {
+      "passed": 2,
+      "total": 2,
+      "all_passed": true,
+      "tests": [
+        {
+          "passed": true,
+          "actual": 14,
+          "expected": 14,
+          "args": [
+            3
+          ]
+        },
+        {
+          "passed": true,
+          "actual": 55,
+          "expected": 55,
+          "args": [
+            5
+          ]
+        }
+      ],
+      "status": "tested"
+    },
+    "heldout": {
+      "passed": 3,
+      "total": 3,
+      "all_passed": true,
+      "tests": [
+        {
+          "passed": true,
+          "actual": 0,
+          "expected": 0,
+          "args": [
+            0
+          ]
+        },
+        {
+          "passed": true,
+          "actual": 1,
+          "expected": 1,
+          "args": [
+            1
+          ]
+        },
+        {
+          "passed": true,
+          "actual": 140,
+          "expected": 140,
+          "args": [
+            7
+          ]
+        }
+      ],
+      "status": "tested"
+    },
+    "model_metadata": {},
+    "changed_lines": 2,
+    "ast_type_similarity": 0.8888888888888888,
+    "diff": "--- original\n+++ repair\n@@ -1,5 +1,5 @@\n def solve(n):\n     total = 0\n-    for i in range(1, n):\n+    for i in range(1, n + 1):\n         total += i * i\n     return total",
+    "localization_correct": null,
+    "human_preservation_score": null,
+    "human_explanation_score": null
+  },
+  {
+    "record_version": 2,
+    "timestamp_utc": "2026-10-28T20:52:15.921270+00:00",
+    "task_id": "bou_13",
+    "category": "boundary",
+    "split": "evaluation",
+    "dataset_origin": "authored_synthetic",
+    "source": "mutation_baseline",
+    "condition": null,
+    "factors": null,
+    "prompt_version": "context-preservation-v2",
+    "task_sha256": "4fdc22f5afbeade9cf725820893117a162399e8dc19a3395e7fa053b4c06127b",
+    "original_code": "def solve(n):\n    total = 0\n    for i in range(1, n):\n        total += i * i * i\n    return total\n",
+    "response": {
+      "repaired_code": "def solve(n):\n    total = 0\n    for i in range(1, n + 1):\n        total += i * i * i\n    return total\n",
+      "faulty_line": null,
+      "explanation": "A deterministic mutation search selected the smallest line edit passing visible examples. This is not LLM feedback.",
+      "candidate_count": 4,
+      "visible_candidates_passing": 1,
+      "latency_seconds": 0.001581,
+      "source": "mutation_baseline"
+    },
+    "visible": {
+      "passed": 2,
+      "total": 2,
+      "all_passed": true,
+      "tests": [
+        {
+          "passed": true,
+          "actual": 36,
+          "expected": 36,
+          "args": [
+            3
+          ]
+        },
+        {
+          "passed": true,
+          "actual": 225,
+          "expected": 225,
+          "args": [
+            5
+          ]
+        }
+      ],
+      "status": "tested"
+    },
+    "heldout": {
+      "passed": 3,
+      "total": 3,
+      "all_passed": true,
+      "tests": [
+        {
+          "passed": true,
+          "actual": 0,
+          "expected": 0,
+          "args": [
+            0
+          ]
+        },
+        {
+          "passed": true,
+          "actual": 1,
+          "expected": 1,
+          "args": [
+            1
+          ]
+        },
+        {
+          "passed": true,
+          "actual": 784,
+          "expected": 784,
+          "args": [
+            7
+          ]
+        }
+      ],
+      "status": "tested"
+    },
+    "model_metadata": {},
+    "changed_lines": 2,
+    "ast_type_similarity": 0.9014084507042254,
+    "diff": "--- original\n+++ repair\n@@ -1,5 +1,5 @@\n def solve(n):\n     total = 0\n-    for i in range(1, n):\n+    for i in range(1, n + 1):\n         total += i * i * i\n     return total",
+    "localization_correct": null,
+    "human_preservation_score": null,
+    "human_explanation_score": null
+  },
+  {
+    "record_version": 2,
+    "timestamp_utc": "2026-10-28T20:52:15.924545+00:00",
+    "task_id": "bou_14",
+    "category": "boundary",
+    "split": "evaluation",
+    "dataset_origin": "authored_synthetic",
+    "source": "mutation_baseline",
+    "condition": null,
+    "factors": null,
+    "prompt_version": "context-preservation-v2",
+    "task_sha256": "1c14bf2a4cfccb234e2c739d0e3e726c38b486fc8e4eb5fb6b8e7c5bdd21b13d",
+    "original_code": "def solve(n):\n    total = 0\n    for i in range(1, n):\n        total += i * i * i * i\n    return total\n",
+    "response": {
+      "repaired_code": "def solve(n):\n    total = 0\n    for i in range(1, n + 1):\n        total += i * i * i * i\n    return total\n",
+      "faulty_line": null,
+      "explanation": "A deterministic mutation search selected the smallest line edit passing visible examples. This is not LLM feedback.",
+      "candidate_count": 4,
+      "visible_candidates_passing": 1,
+      "latency_seconds": 0.001704,
+      "source": "mutation_baseline"
+    },
+    "visible": {
+      "passed": 2,
+      "total": 2,
+      "all_passed": true,
+      "tests": [
+        {
+          "passed": true,
+          "actual": 98,
+          "expected": 98,
+          "args": [
+            3
+          ]
+        },
+        {
+          "passed": true,
+          "actual": 979,
+          "expected": 979,
+          "args": [
+            5
+          ]
+        }
+      ],
+      "status": "tested"
+    },
+    "heldout": {
+      "passed": 3,
+      "total": 3,
+      "all_passed": true,
+      "tests": [
+        {
+          "passed": true,
+          "actual": 0,
+          "expected": 0,
+          "args": [
+            0
+          ]
+        },
+        {
+          "passed": true,
+          "actual": 1,
+          "expected": 1,
+          "args": [
+            1
+          ]
+        },
+        {
+          "passed": true,
+          "actual": 4676,
+          "expected": 4676,
+          "args": [
+            7
+          ]
+        }
+      ],
+      "status": "tested"
+    },
+    "model_metadata": {},
+    "changed_lines": 2,
+    "ast_type_similarity": 0.9113924050632911,
+    "diff": "--- original\n+++ repair\n@@ -1,5 +1,5 @@\n def solve(n):\n     total = 0\n-    for i in range(1, n):\n+    for i in range(1, n + 1):\n         total += i * i * i * i\n     return total",
+    "localization_correct": null,
+    "human_preservation_score": null,
+    "human_explanation_score": null
+  },
+  {
+    "record_version": 2,
+    "timestamp_utc": "2026-10-28T20:52:15.928470+00:00",
+    "task_id": "ret_16",
+    "category": "return",
+    "split": "evaluation",
+    "dataset_origin": "authored_synthetic",
+    "source": "mutation_baseline",
+    "condition": null,
+    "factors": null,
+    "prompt_version": "context-preservation-v2",
+    "task_sha256": "586e074b08a044834a2a61dfab75dbbba5e35626be1e5f9eb4442ecb616045c9",
+    "original_code": "def solve(numbers):\n    total = 0\n    for n in numbers:\n        total += n * 1\n        return total\n",
+    "response": {
+      "repaired_code": "def solve(numbers):\n    total = 0\n    for n in numbers:\n        total += n * 1\n    return total\n",
+      "faulty_line": null,
+      "explanation": "A deterministic mutation search selected the smallest line edit passing visible examples. This is not LLM feedback.",
+      "candidate_count": 3,
+      "visible_candidates_passing": 1,
+      "latency_seconds": 0.001056,
+      "source": "mutation_baseline"
+    },
+    "visible": {
+      "passed": 2,
+      "total": 2,
+      "all_passed": true,
+      "tests": [
+        {
+          "passed": true,
+          "actual": 6,
+          "expected": 6,
+          "args": [
+            [
+              1,
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "passed": true,
+          "actual": 9,
+          "expected": 9,
+          "args": [
+            [
+              4,
+              5
+            ]
+          ]
+        }
+      ],
+      "status": "tested"
+    },
+    "heldout": {
+      "passed": 3,
+      "total": 3,
+      "all_passed": true,
+      "tests": [
+        {
+          "passed": true,
+          "actual": 0,
+          "expected": 0,
+          "args": [
+            []
+          ]
+        },
+        {
+          "passed": true,
+          "actual": 0,
+          "expected": 0,
+          "args": [
+            [
+              0
+            ]
+          ]
+        },
+        {
+          "passed": true,
+          "actual": 4,
+          "expected": 4,
+          "args": [
+            [
+              -2,
+              5,
+              1
+            ]
+          ]
+        }
+      ],
+      "status": "tested"
+    },
+    "model_metadata": {},
+    "changed_lines": 2,
+    "ast_type_similarity": 0.88,
+    "diff": "--- original\n+++ repair\n@@ -2,4 +2,4 @@\n     total = 0\n     for n in numbers:\n         total += n * 1\n-        return total\n+    return total",
+    "localization_correct": null,
+    "human_preservation_score": null,
+    "human_explanation_score": null
+  },
+  {
+    "record_version": 2,
+    "timestamp_utc": "2026-10-28T20:52:15.930164+00:00",
+    "task_id": "ret_17",
+    "category": "return",
+    "split": "evaluation",
+    "dataset_origin": "authored_synthetic",
+    "source": "mutation_baseline",
+    "condition": null,
+    "factors": null,
+    "prompt_version": "context-preservation-v2",
+    "task_sha256": "76fd5e325a365a6f8fb3dfc538ef8ce61f8b5d949058b3d05f079f5d7d70eee8",
+    "original_code": "def solve(numbers):\n    total = 0\n    for n in numbers:\n        total += n * 2\n        return total\n",
+    "response": {
+      "repaired_code": "def solve(numbers):\n    total = 0\n    for n in numbers:\n        total += n * 2\n    return total\n",
+      "faulty_line": null,
+      "explanation": "A deterministic mutation search selected the smallest line edit passing visible examples. This is not LLM feedback.",
+      "candidate_count": 3,
+      "visible_candidates_passing": 1,
+      "latency_seconds": 0.000703,
+      "source": "mutation_baseline"
+    },
+    "visible": {
+      "passed": 2,
+      "total": 2,
+      "all_passed": true,
+      "tests": [
+        {
+          "passed": true,
+          "actual": 12,
+          "expected": 12,
+          "args": [
+            [
+              1,
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "passed": true,
+          "actual": 18,
+          "expected": 18,
+          "args": [
+            [
+              4,
+              5
+            ]
+          ]
+        }
+      ],
+      "status": "tested"
+    },
+    "heldout": {
+      "passed": 3,
+      "total": 3,
+      "all_passed": true,
+      "tests": [
+        {
+          "passed": true,
+          "actual": 0,
+          "expected": 0,
+          "args": [
+            []
+          ]
+        },
+        {
+          "passed": true,
+          "actual": 0,
+          "expected": 0,
+          "args": [
+            [
+              0
+            ]
+          ]
+        },
+        {
+          "passed": true,
+          "actual": 8,
+          "expected": 8,
+          "args": [
+            [
+              -2,
+              5,
+              1
+            ]
+          ]
+        }
+      ],
+      "status": "tested"
+    },
+    "model_metadata": {},
+    "changed_lines": 2,
+    "ast_type_similarity": 0.88,
+    "diff": "--- original\n+++ repair\n@@ -2,4 +2,4 @@\n     total = 0\n     for n in numbers:\n         total += n * 2\n-        return total\n+    return total",
+    "localization_correct": null,
+    "human_preservation_score": null,
+    "human_explanation_score": null
+  },
+  {
+    "record_version": 2,
+    "timestamp_utc": "2026-10-28T20:52:15.931824+00:00",
+    "task_id": "ret_18",
+    "category": "return",
+    "split": "evaluation",
+    "dataset_origin": "authored_synthetic",
+    "source": "mutation_baseline",
+    "condition": null,
+    "factors": null,
+    "prompt_version": "context-preservation-v2",
+    "task_sha256": "5a6bf2b41a1ff896f1e73f6a10555fd8db42c5d7b9b4994a146a37d4689d24c8",
+    "original_code": "def solve(numbers):\n    total = 0\n    for n in numbers:\n        total += n * 3\n        return total\n",
+    "response": {
+      "repaired_code": "def solve(numbers):\n    total = 0\n    for n in numbers:\n        total += n * 3\n    return total\n",
+      "faulty_line": null,
+      "explanation": "A deterministic mutation search selected the smallest line edit passing visible examples. This is not LLM feedback.",
+      "candidate_count": 3,
+      "visible_candidates_passing": 1,
+      "latency_seconds": 0.000729,
+      "source": "mutation_baseline"
+    },
+    "visible": {
+      "passed": 2,
+      "total": 2,
+      "all_passed": true,
+      "tests": [
+        {
+          "passed": true,
+          "actual": 18,
+          "expected": 18,
+          "args": [
+            [
+              1,
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "passed": true,
+          "actual": 27,
+          "expected": 27,
+          "args": [
+            [
+              4,
+              5
+            ]
+          ]
+        }
+      ],
+      "status": "tested"
+    },
+    "heldout": {
+      "passed": 3,
+      "total": 3,
+      "all_passed": true,
+      "tests": [
+        {
+          "passed": true,
+          "actual": 0,
+          "expected": 0,
+          "args": [
+            []
+          ]
+        },
+        {
+          "passed": true,
+          "actual": 0,
+          "expected": 0,
+          "args": [
+            [
+              0
+            ]
+          ]
+        },
+        {
+          "passed": true,
+          "actual": 12,
+          "expected": 12,
+          "args": [
+            [
+              -2,
+              5,
+              1
+            ]
+          ]
+        }
+      ],
+      "status": "tested"
+    },
+    "model_metadata": {},
+    "changed_lines": 2,
+    "ast_type_similarity": 0.88,
+    "diff": "--- original\n+++ repair\n@@ -2,4 +2,4 @@\n     total = 0\n     for n in numbers:\n         total += n * 3\n-        return total\n+    return total",
+    "localization_correct": null,
+    "human_preservation_score": null,
+    "human_explanation_score": null
+  },
+  {
+    "record_version": 2,
+    "timestamp_utc": "2026-10-28T20:52:15.933645+00:00",
+    "task_id": "ret_19",
+    "category": "return",
+    "split": "evaluation",
+    "dataset_origin": "authored_synthetic",
+    "source": "mutation_baseline",
+    "condition": null,
+    "factors": null,
+    "prompt_version": "context-preservation-v2",
+    "task_sha256": "2eed260a42596f71c14c9608b7a7223541d74170708f04f429fd2bebc9f4cd9d",
+    "original_code": "def solve(numbers):\n    total = 0\n    for n in numbers:\n        total += n * 4\n        return total\n",
+    "response": {
+      "repaired_code": "def solve(numbers):\n    total = 0\n    for n in numbers:\n        total += n * 4\n    return total\n",
+      "faulty_line": null,
+      "explanation": "A deterministic mutation search selected the smallest line edit passing visible examples. This is not LLM feedback.",
+      "candidate_count": 3,
+      "visible_candidates_passing": 1,
+      "latency_seconds": 0.000853,
+      "source": "mutation_baseline"
+    },
+    "visible": {
+      "passed": 2,
+      "total": 2,
+      "all_passed": true,
+      "tests": [
+        {
+          "passed": true,
+          "actual": 24,
+          "expected": 24,
+          "args": [
+            [
+              1,
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "passed": true,
+          "actual": 36,
+          "expected": 36,
+          "args": [
+            [
+              4,
+              5
+            ]
+          ]
+        }
+      ],
+      "status": "tested"
+    },
+    "heldout": {
+      "passed": 3,
+      "total": 3,
+      "all_passed": true,
+      "tests": [
+        {
+          "passed": true,
+          "actual": 0,
+          "expected": 0,
+          "args": [
+            []
+          ]
+        },
+        {
+          "passed": true,
+          "actual": 0,
+          "expected": 0,
+          "args": [
+            [
+              0
+            ]
+          ]
+        },
+        {
+          "passed": true,
+          "actual": 16,
+          "expected": 16,
+          "args": [
+            [
+              -2,
+              5,
+              1
+            ]
+          ]
+        }
+      ],
+      "status": "tested"
+    },
+    "model_metadata": {},
+    "changed_lines": 2,
+    "ast_type_similarity": 0.88,
+    "diff": "--- original\n+++ repair\n@@ -2,4 +2,4 @@\n     total = 0\n     for n in numbers:\n         total += n * 4\n-        return total\n+    return total",
+    "localization_correct": null,
+    "human_preservation_score": null,
+    "human_explanation_score": null
+  },
+  {
+    "record_version": 2,
+    "timestamp_utc": "2026-10-28T20:52:15.936846+00:00",
+    "task_id": "var_21",
+    "category": "variable",
+    "split": "evaluation",
+    "dataset_origin": "authored_synthetic",
+    "source": "mutation_baseline",
+    "condition": null,
+    "factors": null,
+    "prompt_version": "context-preservation-v2",
+    "task_sha256": "059dc535b900c5a01c0f6d3b2ef28bd1b154cc17fe0a18ca6d4887c54bbdabee",
+    "original_code": "def solve(numbers):\n    total = 0\n    for n in numbers:\n        value = n // 2\n        total += n\n    return total\n",
+    "response": {
+      "repaired_code": "def solve(numbers):\n    total = 0\n    for n in numbers:\n        value = n // 2\n        total += value\n    return total\n",
+      "faulty_line": null,
+      "explanation": "A deterministic mutation search selected the smallest line edit passing visible examples. This is not LLM feedback.",
+      "candidate_count": 5,
+      "visible_candidates_passing": 1,
+      "latency_seconds": 0.001714,
+      "source": "mutation_baseline"
+    },
+    "visible": {
+      "passed": 2,
+      "total": 2,
+      "all_passed": true,
+      "tests": [
+        {
+          "passed": true,
+          "actual": 9,
+          "expected": 9,
+          "args": [
+            [
+              6,
+              12
+            ]
+          ]
+        },
+        {
+          "passed": true,
+          "actual": 5,
+          "expected": 5,
+          "args": [
+            [
+              9,
+              3
+            ]
+          ]
+        }
+      ],
+      "status": "tested"
+    },
+    "heldout": {
+      "passed": 3,
+      "total": 3,
+      "all_passed": true,
+      "tests": [
+        {
+          "passed": true,
+          "actual": 0,
+          "expected": 0,
+          "args": [
+            []
+          ]
+        },
+        {
+          "passed": true,
+          "actual": -1,
+          "expected": -1,
+          "args": [
+            [
+              0,
+              -6,
+              4
+            ]
+          ]
+        },
+        {
+          "passed": true,
+          "actual": 4,
+          "expected": 4,
+          "args": [
+            [
+              1,
+              2,
+              3,
+              4
+            ]
+          ]
+        }
+      ],
+      "status": "tested"
+    },
+    "model_metadata": {},
+    "changed_lines": 2,
+    "ast_type_similarity": 1.0,
+    "diff": "--- original\n+++ repair\n@@ -2,5 +2,5 @@\n     total = 0\n     for n in numbers:\n         value = n // 2\n-        total += n\n+        total += value\n     return total",
+    "localization_correct": null,
+    "human_preservation_score": null,
+    "human_explanation_score": null
+  },
+  {
+    "record_version": 2,
+    "timestamp_utc": "2026-10-28T20:52:15.940323+00:00",
+    "task_id": "var_22",
+    "category": "variable",
+    "split": "evaluation",
+    "dataset_origin": "authored_synthetic",
+    "source": "mutation_baseline",
+    "condition": null,
+    "factors": null,
+    "prompt_version": "context-preservation-v2",
+    "task_sha256": "8a0a28976950cf36a735341e3896c82c05b3fda06ac2a698c0d570ae1f036686",
+    "original_code": "def solve(numbers):\n    total = 0\n    for n in numbers:\n        value = n // 3\n        total += n\n    return total\n",
+    "response": {
+      "repaired_code": "def solve(numbers):\n    total = 0\n    for n in numbers:\n        value = n // 3\n        total += value\n    return total\n",
+      "faulty_line": null,
+      "explanation": "A deterministic mutation search selected the smallest line edit passing visible examples. This is not LLM feedback.",
+      "candidate_count": 5,
+      "visible_candidates_passing": 1,
+      "latency_seconds": 0.002242,
+      "source": "mutation_baseline"
+    },
+    "visible": {
+      "passed": 2,
+      "total": 2,
+      "all_passed": true,
+      "tests": [
+        {
+          "passed": true,
+          "actual": 6,
+          "expected": 6,
+          "args": [
+            [
+              6,
+              12
+            ]
+          ]
+        },
+        {
+          "passed": true,
+          "actual": 4,
+          "expected": 4,
+          "args": [
+            [
+              9,
+              3
+            ]
+          ]
+        }
+      ],
+      "status": "tested"
+    },
+    "heldout": {
+      "passed": 3,
+      "total": 3,
+      "all_passed": true,
+      "tests": [
+        {
+          "passed": true,
+          "actual": 0,
+          "expected": 0,
+          "args": [
+            []
+          ]
+        },
+        {
+          "passed": true,
+          "actual": -1,
+          "expected": -1,
+          "args": [
+            [
+              0,
+              -6,
+              4
+            ]
+          ]
+        },
+        {
+          "passed": true,
+          "actual": 2,
+          "expected": 2,
+          "args": [
+            [
+              1,
+              2,
+              3,
+              4
+            ]
+          ]
+        }
+      ],
+      "status": "tested"
+    },
+    "model_metadata": {},
+    "changed_lines": 2,
+    "ast_type_similarity": 1.0,
+    "diff": "--- original\n+++ repair\n@@ -2,5 +2,5 @@\n     total = 0\n     for n in numbers:\n         value = n // 3\n-        total += n\n+        total += value\n     return total",
+    "localization_correct": null,
+    "human_preservation_score": null,
+    "human_explanation_score": null
+  },
+  {
+    "record_version": 2,
+    "timestamp_utc": "2026-10-28T20:52:15.943148+00:00",
+    "task_id": "var_23",
+    "category": "variable",
+    "split": "evaluation",
+    "dataset_origin": "authored_synthetic",
+    "source": "mutation_baseline",
+    "condition": null,
+    "factors": null,
+    "prompt_version": "context-preservation-v2",
+    "task_sha256": "173cee160a2677d6eedef1133f51322f3f5162cf387de9446e313d93e9a35b1f",
+    "original_code": "def solve(numbers):\n    total = 0\n    for n in numbers:\n        value = n // 4\n        total += n\n    return total\n",
+    "response": {
+      "repaired_code": "def solve(numbers):\n    total = 0\n    for n in numbers:\n        value = n // 4\n        total += value\n    return total\n",
+      "faulty_line": null,
+      "explanation": "A deterministic mutation search selected the smallest line edit passing visible examples. This is not LLM feedback.",
+      "candidate_count": 5,
+      "visible_candidates_passing": 1,
+      "latency_seconds": 0.001687,
+      "source": "mutation_baseline"
+    },
+    "visible": {
+      "passed": 2,
+      "total": 2,
+      "all_passed": true,
+      "tests": [
+        {
+          "passed": true,
+          "actual": 4,
+          "expected": 4,
+          "args": [
+            [
+              6,
+              12
+            ]
+          ]
+        },
+        {
+          "passed": true,
+          "actual": 2,
+          "expected": 2,
+          "args": [
+            [
+              9,
+              3
+            ]
+          ]
+        }
+      ],
+      "status": "tested"
+    },
+    "heldout": {
+      "passed": 3,
+      "total": 3,
+      "all_passed": true,
+      "tests": [
+        {
+          "passed": true,
+          "actual": 0,
+          "expected": 0,
+          "args": [
+            []
+          ]
+        },
+        {
+          "passed": true,
+          "actual": -1,
+          "expected": -1,
+          "args": [
+            [
+              0,
+              -6,
+              4
+            ]
+          ]
+        },
+        {
+          "passed": true,
+          "actual": 1,
+          "expected": 1,
+          "args": [
+            [
+              1,
+              2,
+              3,
+              4
+            ]
+          ]
+        }
+      ],
+      "status": "tested"
+    },
+    "model_metadata": {},
+    "changed_lines": 2,
+    "ast_type_similarity": 1.0,
+    "diff": "--- original\n+++ repair\n@@ -2,5 +2,5 @@\n     total = 0\n     for n in numbers:\n         value = n // 4\n-        total += n\n+        total += value\n     return total",
+    "localization_correct": null,
+    "human_preservation_score": null,
+    "human_explanation_score": null
+  },
+  {
+    "record_version": 2,
+    "timestamp_utc": "2026-10-28T20:52:15.945917+00:00",
+    "task_id": "var_24",
+    "category": "variable",
+    "split": "evaluation",
+    "dataset_origin": "authored_synthetic",
+    "source": "mutation_baseline",
+    "condition": null,
+    "factors": null,
+    "prompt_version": "context-preservation-v2",
+    "task_sha256": "3ed65b1b139e9c9ece4e89061df9904195b56868196832557dc96cafd6dcf8e7",
+    "original_code": "def solve(numbers):\n    total = 0\n    for n in numbers:\n        value = n // 5\n        total += n\n    return total\n",
+    "response": {
+      "repaired_code": "def solve(numbers):\n    total = 0\n    for n in numbers:\n        value = n // 5\n        total += value\n    return total\n",
+      "faulty_line": null,
+      "explanation": "A deterministic mutation search selected the smallest line edit passing visible examples. This is not LLM feedback.",
+      "candidate_count": 5,
+      "visible_candidates_passing": 1,
+      "latency_seconds": 0.001623,
+      "source": "mutation_baseline"
+    },
+    "visible": {
+      "passed": 2,
+      "total": 2,
+      "all_passed": true,
+      "tests": [
+        {
+          "passed": true,
+          "actual": 3,
+          "expected": 3,
+          "args": [
+            [
+              6,
+              12
+            ]
+          ]
+        },
+        {
+          "passed": true,
+          "actual": 1,
+          "expected": 1,
+          "args": [
+            [
+              9,
+              3
+            ]
+          ]
+        }
+      ],
+      "status": "tested"
+    },
+    "heldout": {
+      "passed": 3,
+      "total": 3,
+      "all_passed": true,
+      "tests": [
+        {
+          "passed": true,
+          "actual": 0,
+          "expected": 0,
+          "args": [
+            []
+          ]
+        },
+        {
+          "passed": true,
+          "actual": -2,
+          "expected": -2,
+          "args": [
+            [
+              0,
+              -6,
+              4
+            ]
+          ]
+        },
+        {
+          "passed": true,
+          "actual": 0,
+          "expected": 0,
+          "args": [
+            [
+              1,
+              2,
+              3,
+              4
+            ]
+          ]
+        }
+      ],
+      "status": "tested"
+    },
+    "model_metadata": {},
+    "changed_lines": 2,
+    "ast_type_similarity": 1.0,
+    "diff": "--- original\n+++ repair\n@@ -2,5 +2,5 @@\n     total = 0\n     for n in numbers:\n         value = n // 5\n-        total += n\n+        total += value\n     return total",
+    "localization_correct": null,
+    "human_preservation_score": null,
+    "human_explanation_score": null
+  }
+]
